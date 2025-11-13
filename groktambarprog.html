@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambar Express - Indulgencia Emocional en Licores</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Georgia', serif;
+            background-color: #000000;
+            color: #FFFFFF;
+        }
+        header {
+            background-color: #800000;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            color: #D4AF37;
+            font-size: 3em;
+        }
+        nav {
+            background-color: #D4AF37;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #000000;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            text-align: center;
+            padding: 50px;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5));
+        }
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .gallery img {
+            width: 300px;
+            margin: 10px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+        }
+        .products {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .product {
+            background-color: #800000;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            width: 250px;
+        }
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .product button {
+            background-color: #D4AF37;
+            color: #000000;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+        footer {
+            background-color: #800000;
+            padding: 10px;
+            text-align: center;
+            color: #D4AF37;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tambar Express</h1>
+        <p>Donde Cada Sorbo Despierta Emociones</p>
+    </header>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Ofertas</a>
+        <a href="#">Sobre Nosotros</a>
+        <a href="#">Contacto</a>
+    </nav>
+    <section class="hero">
+        <h2>Siente la Alegría de Celebrar con Nuestros Licores Premium</h2>
+        <p>Imagina el calor de una reunión, el tintineo de copas, el sabor que une momentos. Explora nuestra colección y deja que las emociones fluyan.</p>
+    </section>
+    <section class="gallery">
+        <!-- Imágenes emotivas de celebraciones con personas latinas, gratuitas de Pexels y Unsplash -->
+        <img src="https://images.pexels.com/photos/5738386/pexels-photo-5738386.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Grupo latino celebrando con cervezas, sonriendo alegremente">
+        <img src="https://images.pexels.com/photos/8158292/pexels-photo-8158292.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Amigos latinos brindando con bebidas en una fiesta vibrante">
+        <img src="https://images.unsplash.com/photo-1661724732288-0d1a8a835f5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Jóvenes latinos brindando con shots de tequila en terraza">
+        <img src="https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Grupo diverso celebrando con bebidas mexicanas">
+        <img src="https://images.unsplash.com/photo-1627735832016-8bc8b0c17125?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Amigos latinos riendo y brindando en un bar">
+    </section>
+    <section class="products">
+        <!-- Productos con botellas, precios, botones de compra y QR -->
+        <div class="product">
+            <img src="https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Botella de Whiskey Premium">
+            <h3>Whiskey Premium</h3>
+            <p>$50</p>
+            <button>Ver Comprar</button>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?data=Whiskey%20Premium%20-%20$50&size=100x100" alt="QR para Whiskey Premium $50">
+        </div>
+        <div class="product">
+            <img src="https://images.pexels.com/photos/208320/pexels-photo-208320.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Botella de Tequila Alta Gama">
+            <h3>Tequila Alta Gama</h3>
+            <p>$60</p>
+            <button>Ver Comprar</button>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?data=Tequila%20Alta%20Gama%20-%20$60&size=100x100" alt="QR para Tequila Alta Gama $60">
+        </div>
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1558611844-4711919e3a84?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Botella de Vino Vintage">
+            <h3>Vino Vintage</h3>
+            <p>$45</p>
+            <button>Ver Comprar</button>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?data=Vino%20Vintage%20-%20$45&size=100x100" alt="QR para Vino Vintage $45">
+        </div>
+        <div class="product">
+            <img src="https://images.pexels.com/photos/1307698/pexels-photo-1307698.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Botella de Ron Exclusivo">
+            <h3>Ron Exclusivo</h3>
+            <p>$55</p>
+            <button>Ver Comprar</button>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?data=Ron%20Exclusivo%20-%20$55&size=100x100" alt="QR para Ron Exclusivo $55">
+        </div>
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Botella de Vodka Premium">
+            <h3>Vodka Premium</h3>
+            <p>$40</p>
+            <button>Ver Comprar</button>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?data=Vodka%20Premium%20-%20$40&size=100x100" alt="QR para Vodka Premium $40">
+        </div>
+    </section>
+    <section class="content">
+        <h3>Nuestra Colección Emocional</h3>
+        <p>En Tambar Express, cada botella es una historia de pasión y alegría. Descubre ofertas exclusivas y entrega rápida para que tus momentos sean inolvidables.</p>
+        <p>Bebe responsablemente. Solo para mayores de 18 años.</p>
+    </section>
+    <footer>
+        <p>&copy; 2025 Tambar Express. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
